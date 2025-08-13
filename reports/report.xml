@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="rspec" tests="20" skipped="0" failures="0" errors="0" time="0.199502" timestamp="2025-08-12T19:23:56-06:00" hostname="carlos-Inspiron-7373">
+<properties>
+<property name="seed" value="19325"/>
+</properties>
+<testcase classname="spec.requests.trades_spec" name="Trades PUT /trades/:id returns status 405" file="./spec/requests/trades_spec.rb" time="0.035979"></testcase>
+<testcase classname="spec.requests.trades_spec" name="Trades PATCH /trades/:id returns status 405" file="./spec/requests/trades_spec.rb" time="0.005921"></testcase>
+<testcase classname="spec.requests.trades_spec" name="Trades DELETE /trades/:id returns status 405" file="./spec/requests/trades_spec.rb" time="0.005767"></testcase>
+<testcase classname="spec.requests.trades_spec" name="Trades GET /trades/:id when trade by given ID exists returns JSON of a corresponding trade" file="./spec/requests/trades_spec.rb" time="0.011003"></testcase>
+<testcase classname="spec.requests.trades_spec" name="Trades GET /trades/:id when trade by given ID exists returns 200 status code" file="./spec/requests/trades_spec.rb" time="0.008457"></testcase>
+<testcase classname="spec.requests.trades_spec" name="Trades GET /trades/:id when trade by given ID does not exist returns 404 status code" file="./spec/requests/trades_spec.rb" time="0.004764"></testcase>
+<testcase classname="spec.requests.trades_spec" name="Trades POST /trades when incoming parameters are correct returns JSON of a created trade" file="./spec/requests/trades_spec.rb" time="0.004646"></testcase>
+<testcase classname="spec.requests.trades_spec" name="Trades POST /trades when incoming parameters are correct returns status code 201" file="./spec/requests/trades_spec.rb" time="0.004924"></testcase>
+<testcase classname="spec.requests.trades_spec" name="Trades POST /trades when incoming parameters are correct adds a trade to the database" file="./spec/requests/trades_spec.rb" time="0.007228"></testcase>
+<testcase classname="spec.requests.trades_spec" name="Trades POST /trades when &quot;shares&quot; is less than 0 does not add a trade to the database" file="./spec/requests/trades_spec.rb" time="0.006423"></testcase>
+<testcase classname="spec.requests.trades_spec" name="Trades POST /trades when &quot;shares&quot; is less than 0 returns 400 status code" file="./spec/requests/trades_spec.rb" time="0.003754"></testcase>
+<testcase classname="spec.requests.trades_spec" name="Trades POST /trades when &quot;trade_type&quot; is invalid does not add a trade to the database" file="./spec/requests/trades_spec.rb" time="0.005705"></testcase>
+<testcase classname="spec.requests.trades_spec" name="Trades POST /trades when &quot;trade_type&quot; is invalid returns 400 status code" file="./spec/requests/trades_spec.rb" time="0.003430"></testcase>
+<testcase classname="spec.requests.trades_spec" name="Trades POST /trades when &quot;shares&quot; is more than 100 does not add a trade to the database" file="./spec/requests/trades_spec.rb" time="0.006092"></testcase>
+<testcase classname="spec.requests.trades_spec" name="Trades POST /trades when &quot;shares&quot; is more than 100 returns 400 status code" file="./spec/requests/trades_spec.rb" time="0.003425"></testcase>
+<testcase classname="spec.requests.trades_spec" name="Trades GET /trades returns status 200" file="./spec/requests/trades_spec.rb" time="0.002885"></testcase>
+<testcase classname="spec.requests.trades_spec" name="Trades GET /trades when there are trades in the system returns trades collection ordered by ID" file="./spec/requests/trades_spec.rb" time="0.010804"></testcase>
+<testcase classname="spec.requests.trades_spec" name="Trades GET /trades when there are trades in the system when &quot;user_id&quot; is provided in the request returns trades of a given user only" file="./spec/requests/trades_spec.rb" time="0.038819"></testcase>
+<testcase classname="spec.requests.trades_spec" name="Trades GET /trades when there are trades in the system when &quot;trade_type&quot; is provided in the request returns trades of a given type only" file="./spec/requests/trades_spec.rb" time="0.013694"></testcase>
+<testcase classname="spec.requests.trades_spec" name="Trades GET /trades when there are no trades in the system returns empty array JSON" file="./spec/requests/trades_spec.rb" time="0.003266"></testcase>
+</testsuite>
